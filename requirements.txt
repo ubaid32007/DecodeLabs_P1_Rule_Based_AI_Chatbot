@@ -1,0 +1,5 @@
+# DecodeLabs Rule-Based AI Chatbot
+# This project uses only the Python Standard Library (random, string,
+# time, sys, datetime), so there are no external dependencies.
+#
+# Python version required: 3.8+
